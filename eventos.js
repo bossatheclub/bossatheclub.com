@@ -19,7 +19,7 @@ window.BOSSA_EVENTOS = [
           {
     fecha: "Jue 24 Dic 2026 · 00:00h",
     nombre: "BOSSA NOCHE",
-    sala: "El Sótano · Madrid",
+    sala: "Goya Social Club · Madrid",
     cartel: "24DIC.webp",
     link: "https://xceed.me/es/madrid/event/bossa-1/255327"
   },
