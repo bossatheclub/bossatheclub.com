@@ -1,21 +1,5 @@
 window.BOSSA_EVENTOS = [
 
-     {
-    fecha: "Dom 06 Dic 2026 · 18:00h",
-    nombre: "BOSSA TARDEO",
-    sala: "El Sótano · Madrid",
-    cartel: "06DIC.webp",
-    link: "https://es.ra.co/events/2577087"
-  },
-
-        {
-    fecha: "Dom 06 Dic 2026 · 00:00h",
-    nombre: "BOSSA NOCHE",
-    sala: "Goya Social Club · Madrid",
-    cartel: "06DIC2.webp",
-    link: "https://xceed.me/es/madrid/event/bossa-1/254196"
-  },
-
   {
     fecha: "Dom 13 Dic 2026 · 18:00h",
     nombre: "BOSSA TARDEO",
@@ -30,6 +14,22 @@ window.BOSSA_EVENTOS = [
     sala: "El Sótano · Madrid",
     cartel: "20DIC.webp",
     link: "https://es.ra.co/events/2577594"
+  },
+
+          {
+    fecha: "Jue 24 Dic 2026 · 00:00h",
+    nombre: "BOSSA NOCHE",
+    sala: "El Sótano · Madrid",
+    cartel: "24DIC.webp",
+    link: "https://xceed.me/es/madrid/event/bossa-1/255327"
+  },
+
+        {
+    fecha: "Dom 27 Dic 2026 · 18:00h",
+    nombre: "BOSSA TARDEO",
+    sala: "El Sótano · Madrid",
+    cartel: "27DIC.webp",
+    link: "https://es.ra.co/events/2577607"
   },
 
 ];
