@@ -28,7 +28,7 @@ window.BOSSA_EVENTOS = [
     fecha: "Dom 03 Ene 2027 · 18:00h",
     nombre: "BOSSA TARDEO",
     sala: "El Sótano · Madrid",
-    cartel: "13DIC.webp",
+    cartel: "03ENE.webp",
     link: "https://es.ra.co/events/2600303"
   },
 
