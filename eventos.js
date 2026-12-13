@@ -1,13 +1,5 @@
 window.BOSSA_EVENTOS = [
 
-  {
-    fecha: "Dom 13 Dic 2026 · 18:00h",
-    nombre: "BOSSA TARDEO",
-    sala: "El Sótano · Madrid",
-    cartel: "13DIC.webp",
-    link: "https://es.ra.co/events/2577102"
-  },
-
     {
     fecha: "Dom 20 Dic 2026 · 18:00h",
     nombre: "BOSSA TARDEO",
@@ -30,6 +22,14 @@ window.BOSSA_EVENTOS = [
     sala: "El Sótano · Madrid",
     cartel: "27DIC.webp",
     link: "https://es.ra.co/events/2577607"
+  },
+
+    {
+    fecha: "Dom 03 Ene 2027 · 18:00h",
+    nombre: "BOSSA TARDEO",
+    sala: "El Sótano · Madrid",
+    cartel: "13DIC.webp",
+    link: "https://es.ra.co/events/2600303"
   },
 
 ];
