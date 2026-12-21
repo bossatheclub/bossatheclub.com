@@ -1,13 +1,5 @@
 window.BOSSA_EVENTOS = [
 
-    {
-    fecha: "Dom 20 Dic 2026 · 18:00h",
-    nombre: "BOSSA TARDEO",
-    sala: "El Sótano · Madrid",
-    cartel: "20DIC.webp",
-    link: "https://es.ra.co/events/2577594"
-  },
-
           {
     fecha: "Jue 24 Dic 2026 · 00:00h",
     nombre: "BOSSA NOCHE",
@@ -30,6 +22,14 @@ window.BOSSA_EVENTOS = [
     sala: "El Sótano · Madrid",
     cartel: "03ENE.webp",
     link: "https://es.ra.co/events/2600303"
+  },
+
+        {
+    fecha: "Vie 08 Ene 2027 · 00:00h",
+    nombre: "BOSSA NOCHE",
+    sala: "ART · Madrid",
+    cartel: "08ENE.webp",
+    link: "https://site.fourvenues.com/es/hector2/events/bossa-x-art-08-01-2027-5YOF"
   },
 
 ];
